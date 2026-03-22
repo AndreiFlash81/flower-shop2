@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Florile Maricuii | Botanical Gallery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#e4e2dd",
+              "outline": "#926f69",
+              "on-surface-variant": "#5d3f3a",
+              "on-secondary-fixed-variant": "#324c3e",
+              "on-background": "#1b1c19",
+              "on-tertiary-container": "#f1ddcc",
+              "surface-variant": "#e4e2dd",
+              "tertiary-fixed": "#f3dfce",
+              "on-primary-fixed": "#410000",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed": "#231a0f",
+              "tertiary-fixed-dim": "#d6c3b3",
+              "primary": "#9c0000",
+              "on-primary-fixed-variant": "#930000",
+              "tertiary-container": "#6f6153",
+              "secondary-fixed-dim": "#b0cdbb",
+              "on-error-container": "#93000a",
+              "inverse-primary": "#ffb4a8",
+              "on-tertiary-fixed-variant": "#514538",
+              "primary-fixed-dim": "#ffb4a8",
+              "on-secondary": "#ffffff",
+              "secondary": "#496455",
+              "primary-container": "#ca0000",
+              "on-secondary-fixed": "#062014",
+              "outline-variant": "#e7bdb6",
+              "surface-container-lowest": "#ffffff",
+              "tertiary": "#56493d",
+              "error": "#ba1a1a",
+              "inverse-surface": "#30312e",
+              "surface-tint": "#c00000",
+              "secondary-fixed": "#ccead6",
+              "on-primary-container": "#ffd8d1",
+              "surface-dim": "#dbdad5",
+              "surface-container": "#f0eee9",
+              "on-surface": "#1b1c19",
+              "on-tertiary": "#ffffff",
+              "on-secondary-container": "#4f6a5b",
+              "surface-bright": "#fbf9f4",
+              "background": "#fbf9f4",
+              "secondary-container": "#ccead6",
+              "surface-container-low": "#f5f3ee",
+              "primary-fixed": "#ffdad4",
+              "inverse-on-surface": "#f2f1ec",
+              "surface-container-high": "#eae8e3",
+              "surface": "#fbf9f4",
+              "on-error": "#ffffff",
+              "error-container": "#ffdad6"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .botanical-glass {
+            background: rgba(251, 249, 244, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fbf9f4]/80 dark:bg-[#1b1c19]/80 backdrop-blur-md flex justify-between items-center px-12 py-6 max-w-full">
+<div class="text-2xl font-serif italic text-[#1b1c19] dark:text-[#fbf9f4]">Florile Maricuii</div>
+<div class="hidden md:flex items-center space-x-12 font-serif text-lg tracking-wide">
+<a class="text-[#9c0000] border-b border-[#9c0000] pb-1" href="#">Shop</a>
+<a class="text-[#496455] dark:text-[#f5f3ee] hover:text-[#9c0000] hover:opacity-70 transition-opacity duration-300" href="#">About</a>
+<a class="text-[#496455] dark:text-[#f5f3ee] hover:text-[#9c0000] hover:opacity-70 transition-opacity duration-300" href="#">Contact</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="text-[#496455] hover:opacity-70 transition-opacity duration-300 scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+</div>
+</nav>
+
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-24 px-12 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" alt="Exquisite custom floral arrangement with deep red roses and wild greenery" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCT1G1JKw6p66sCgLGQZepO1k5DkB3Wu5lJVkEqcVpvSkGYjf6MXVjy5egWOo6tyERaS2GcqKMQ12LZuckOQmaUzCaR_kwXOnoIdybQBK-hatvqjwjRpgC_-ssPLukRKHWlNS5metTY2AZqi5ybSxBEa_IFFqeIa93gd85FUn6nmcT-O_vvxDW-mPYGYOoZ3QXp5j7toVMDvLiLHQ06ihK1Hon4QHnB7TrSJXY4P7qmmzj4KaBezL-0DU6_jKzqMSLG0-D4Sn7Iz9OM"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-4xl">
+<h1 class="font-headline text-6xl md:text-8xl text-on-surface leading-tight tracking-tight mb-8">
+                Florile Maricuii:<br/>
+<span class="italic font-normal">Curated Beauty</span>
+<br/>
+                for Your Home
+            </h1>
+<p class="font-body text-xl text-on-surface-variant max-w-xl mb-12 leading-relaxed">
+                Elevating spaces through intentional botanical artistry. Each arrangement is a hand-crafted dialogue between seasonal textures and artisanal vision.
+            </p>
+<button class="px-10 py-4 bg-primary text-on-primary text-sm tracking-[0.2em] uppercase rounded-sm hover:bg-primary-container transition-colors duration-300">
+                Shop Now
+            </button>
+</div>
+</section>
+
+<!-- Collections Section -->
+<section class="py-32 px-12 bg-surface">
+<div class="flex justify-between items-end mb-20">
+<div class="max-w-2xl">
+<h2 class="font-headline text-4xl mb-6">Seasonal Fragments</h2>
+<p class="text-on-surface-variant text-lg">Exploring the ephemeral beauty of the current harvest through three distinct lenses.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Collection Item 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden mb-6 bg-surface-container">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" alt="Vibrant seasonal blooms in a rustic ceramic vase" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmjmh2bdAqTrMr4AqT3VwBi0dRogI3dhwT5GnttrvCQFakf0nLzeEM4Yt54vcoXYkRWB9dH8LOtjB1RSbUlahk5j8K9KN6BuGvJAh2txxW7L6BsvF11UZ-mxhPVTgB-ueqXhmM4AjDacPfjc1HfAV7egD4nlDnmyEwadzjedqMrixvyS1iP3pY9XkCyaq9Gn8SzYK2w-i8Z2II8JtKSo9ZVkezt8h4auJOKUZVM2lpTQdJB8KmKRSFkyxS-vwu5pKIe2cBUngsPGx7"/>
+</div>
+<h3 class="font-headline text-2xl mb-2">Seasonal Blooms</h3>
+<p class="font-body text-sm tracking-widest uppercase text-secondary">Available Now</p>
+</div>
+<!-- Collection Item 2 (Offset for Asymmetry) -->
+<div class="group cursor-pointer md:mt-12">
+<div class="aspect-[4/5] overflow-hidden mb-6 bg-surface-container">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" alt="The Signature Collection featuring rare white lilies and eucalyptus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYaxzqSQhKD_W-VLyKtewTc9DkItQbT2RZD6xMsNCF5ksQg3UEnRxarTnwnPQtwxGP11ivb9_igtUxGMpBl7p327EYf-OEvJs0FLpULNqlggtu5wvZgE1me-965ZjlqPiEkEyqUXHfgQuSku5cMwW27Nzg7MC3f6hbDenik31f14DEscWx2D3Gi79QhJ6FpVssQA2z9Kkd_0sjbjWtkAIaLC3EFgf5GhXgNeQgZpAav6mtyqT0E96Z5uOvRIgz2FY6yEOt4sIgvoeG"/>
+</div>
+<h3 class="font-headline text-2xl mb-2">The Signature Collection</h3>
+<p class="font-body text-sm tracking-widest uppercase text-secondary">Our Legacy</p>
+</div>
+<!-- Collection Item 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden mb-6 bg-surface-container">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" alt="Elegant dried flower arrangements with pampas grass and lavender" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpB0USrypYjv8_MeN-35FW8LKeExnnnak2TJXIrtFZUo7M3kPOzwx_8dIIK615R2bqMag-B6110JhZvaSIw14TD6pII3eLP2FUtFXiFokSCgFQuvhBqAHr42yqMW3hc9-j7UtLrk7GSQMHAufgzEMGJaT4hy8dl1ECWL5hvWOGSaFJlcefJYTiU6bN23EgISDU4rBdxIr27x6kyD3U4_yisPTr4dbrPmIjduC99JmeaQlDLwgDcWasyZAuOFlZUiB8YgTDCMe7cy8q"/>
+</div>
+<h3 class="font-headline text-2xl mb-2">Dried Arrangements</h3>
+<p class="font-body text-sm tracking-widest uppercase text-secondary">Timeless Texture</p>
+</div>
+</div>
+</section>
+
+<!-- About Section: Poetic & Asymmetric -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-12 grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
+<div class="md:col-span-5">
+<h2 class="font-headline text-5xl mb-8 leading-tight">Where Artistry <br/>Meets Nature</h2>
+<div class="space-y-6 text-on-surface-variant leading-relaxed text-lg">
+<p>Florile Maricuii was born from a singular vision: to treat the floral arrangement as a living sculpture. We do not just sell flowers; we curate sensory experiences that connect the soul back to the earth.</p>
+<p>Our artisans work exclusively with small-scale growers and sustainable meadows, ensuring that every stem in your home carries the narrative of the soil it was raised in.</p>
+</div>
+<button class="mt-12 text-secondary font-semibold tracking-widest uppercase text-sm border-b border-secondary/30 pb-2 hover:border-primary transition-all duration-300">
+                    Discover Our Philosophy
+                </button>
+</div>
+<div class="md:col-span-7 relative">
+<div class="bg-surface-container-lowest p-4 rounded-sm shadow-sm rotate-3 transform translate-x-4">
+<img class="w-full h-[500px] object-cover" alt="Artisanal florist hands carefully arranging delicate blooms" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFAm9UdRbwazXgyMtn66F3Gi1Sfd-2mq9C9XVXwBfqIjlZDEFEtSuRhmIfeA3N-_VGHRReV52NKfOKiXXHUwq6mnC9TLmb9yR26CjfSUoDT57mxDDn-DzTQHUp7m1Kx0crY3zVKj0RY-q09yVcRNg_EPmUXvv0_vcVDYA37u-guP8T7VQ29vJhlGJKCfLoqZ6wiVgpkcB9PVH3a9EEKHzP3A_ZDOo9zQjXKivSt67RFPX99bhtle6q9BLk1EME24BaDl7Ll_7ALaP9"/>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-surface-container p-4 rounded-sm shadow-lg -rotate-6 hidden md:block w-64">
+<img class="w-full h-48 object-cover" alt="Close up of botanical textures and petals" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoYyMgIyswD3seK7YjKPHHrBYEaXTjyTmcrbGcS09jVKq4xidFLes2tGWtESFKZI788YBHorM-YjUVjzQXIv2_E3cEsud0lD-qjK9wLAWB4v1IFYJ7MjI-5X2skIP1HqObbB1ti3yWKwA8VEBdCsoVB0TMxPIbeFKhRYVLxJV7FW4kWHrdnvKNVKXetr-clw0mCAHEodhCGMXHz9qx_adFwguKepxmuviwWrPjND-j2kf0XYEM0uc1tMaqBOzKCgcXM_KlVpY-qhhs"/>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Gallery: Pinterest Grid -->
+<section class="py-32 px-12">
+<div class="text-center mb-20">
+<h2 class="font-headline text-4xl mb-4 italic">The Botanical Gallery</h2>
+<p class="font-body text-sm tracking-[0.3em] uppercase text-on-surface-variant">A Visual Journal of Life in Bloom</p>
+</div>
+<div class="columns-1 md:columns-2 lg:columns-3 gap-8 space-y-8">
+<div class="break-inside-avoid">
+<img class="w-full h-auto bg-surface-container" alt="Soft pink peonies in morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZgqJ2rgwyBP1zU8AtbvVhIwY2rFRL9ChWW7tkuUPWYHdYKaNjHrk0fnAXoYM3YkJy_9uvwFmyTSCldzZ-kXmO7M1zCYYhKflfsVEyuEMg6uBUuGrWF_wAzHtNca-viIvpoe0BgGkzedCUYVujtGykAs2W8zYWs7IDFiBv6J9tCydbtl4LoOd1oqmtOw4sC5fNXofUkV8ccBSg4BdSkV_JBqGmBj4lGzewngyO4q3wVHzBC1MmjBlUWxKHqDXADUn0e6jo57nQ6p_p"/>
+</div>
+<div class="break-inside-avoid">
+<img class="w-full h-auto bg-surface-container" alt="Moody dark floral composition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq347yuidaSAZCf_0IZlnEbFYjCnTi1f5HKGlR2KUodSxE8xX_FpCZ2rzonjy4oV4TopH-iiVLyDfoy0jAzZNCEs73vNNL6zGZAli3OMBp-Jgpajfo5z-fdwYGdoAN5bfJvT8ZuYsVNnThjt3Fu64MIhWfXcidfq9GNVaNVUMsRWY9yKDnJH3wo6TqOj3pnfb3eRV9a10sr0S6itikO5T31GmVw8vh1YCvXHnCdTE9v09-GU9daL5FxYQqsWXmsnIW02HvvCcF5VsE"/>
+</div>
+<div class="break-inside-avoid">
+<img class="w-full h-auto bg-surface-container" alt="Single elegant stem in a glass vase" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdnP5gKv5YERYoYpma9h3duHHnnwNIyahldX15TFlDvjwaIzTVlLEn6PfGEtM4BB7_n47RDEBzb9XHbMRGHrt2XQQjlrRdNHQbS1nFd5lkE3boDixianarBqUvAhPIUKBOfppgGzK4X1ARHKkEVk6f9NBuZWsRmsJB5IjWk6r-yZktE0QQ1uRSov1dDkxgtLzw-4FP6Pvnfwo4MGfuKtw5iLka1x_nCc9RtcPBHCJRsv5SVRMD2ssB-oPf-MpeuxMkqH6GEWtQxPBV"/>
+</div>
+<div class="break-inside-avoid">
+<img class="w-full h-auto bg-surface-container" alt="Floral flat lay on parchment paper" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCm1zQxfNuM6BbylQXDKST7c-6P9a16_1NlW8TEO2EqPf1ccnjfEzSb64RmxpMxiAz3qQNhBO5Lp15WNsGgKBI9nNuM2PDUCSakAZbyQU7XRd28kiLoLrXeMJkrugnX6yTJe3Hm-fUCCT1OQneHOqWAvZ8qJ9nRC5_OKOWVb8Ak3VrK_xOp_yH5nCTWML7Rhf7ZN0xPjqxQO8qBRBC930IJ7ij3G7ahykzuGjxsQGDaxJrfV-__zKqbejEK8Ouc2brQ6YBrFDz1ZYA_"/>
+</div>
+<div class="break-inside-avoid">
+<img class="w-full h-auto bg-surface-container" alt="Wildflower bouquet with silk ribbons" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkY2iU5XXs-GRPSjka6G4oj1uvB7ruOhmKY3NuRgxZUpu5vf3VEGsu2u04QO6sUHV9nuqDOFGy_sJEz7owH6hJGghzQgjtePoSRIOObP669RY26fRIpABxIFv1RIo__L287guaqfW6khmkuevVnMHNRQQ3_D_B9l7qUO5ywE62WxpVJoSF9Bg0SaJ_lbhIoMya9-01f1QEIokR0OGfMqn6nDDdhyHQRF37x__QAvGXCBv4jyjfMpUJsnww8_dDnDdVPbmq-hf4I06K"/>
+</div>
+<div class="break-inside-avoid">
+<img class="w-full h-auto bg-surface-container" alt="Daffodils and spring morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGh2z7xKdWuByEsXZY-9Y8vFnx1rx07ZYcrKGhTSkchmTa-w6vm1RnYzaqtUvPHJbKUXOH_dTweuIWBQDdbr1ODmE5wM2y95gbcBQh225jT-x56eIB4ZVu84Sa6PgzZHZ74fSA5i_JJqai-n6W-V52TBCqVDOs2d-dnZ9CAJaoMsOGxJLStqLfR_v2uv-OogJWETyd4CwBMZeISPxpm4wrh-TkLYsOloCxO01LT7r27ERTys9DyUQIEjXr_DHOfn9ziXwIaonPHFn2"/>
+</div>
+</div>
+</section>
+
+<!-- Newsletter -->
+<section class="py-32 bg-surface-container-highest flex flex-col items-center text-center px-12">
+<h2 class="font-headline text-4xl mb-6">Join the Garden</h2>
+<p class="text-on-surface-variant max-w-md mb-12">Receive weekly botanical insights, early access to new collections, and stories from the greenhouse.</p>
+<form class="w-full max-w-lg flex flex-col md:flex-row gap-4">
+<input class="flex-grow bg-surface-container-lowest border-none px-6 py-4 focus:ring-1 focus:ring-primary text-sm outline-variant/20" placeholder="Email Address" type="email"/>
+<button class="bg-primary text-on-primary px-8 py-4 text-sm tracking-widest uppercase hover:bg-primary-container transition-all" type="submit">Subscribe</button>
+</form>
+</section>
+
+<!-- Footer -->
+<footer class="bg-[#f5f3ee] dark:bg-[#121311] w-full py-20 px-12 border-t border-[#496455]/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto">
+<div class="md:col-span-1">
+<div class="text-xl font-serif text-[#9c0000] mb-8">Florile Maricuii</div>
+<p class="font-sans text-sm tracking-widest uppercase text-[#496455] dark:text-[#fbf9f4]">&copy; 2024 Florile Maricuii. Crafted for the Botanical Soul.</p>
+</div>
+<div>
+<h4 class="font-sans text-sm tracking-widest uppercase text-[#496455] mb-6 font-bold">Menu</h4>
+<ul class="space-y-4">
+<li><a class="font-sans text-sm tracking-widest uppercase text-[#496455]/80 dark:text-[#fbf9f4]/60 hover:text-[#9c0000] transition-colors duration-300" href="#">Journal</a></li>
+<li><a class="font-sans text-sm tracking-widest uppercase text-[#496455]/80 dark:text-[#fbf9f4]/60 hover:text-[#9c0000] transition-colors duration-300" href="#">Sustainability</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-sans text-sm tracking-widest uppercase text-[#496455] mb-6 font-bold">Support</h4>
+<ul class="space-y-4">
+<li><a class="font-sans text-sm tracking-widest uppercase text-[#496455]/80 dark:text-[#fbf9f4]/60 hover:text-[#9c0000] transition-colors duration-300" href="#">Shipping &amp; Returns</a></li>
+<li><a class="font-sans text-sm tracking-widest uppercase text-[#496455]/80 dark:text-[#fbf9f4]/60 hover:text-[#9c0000] transition-colors duration-300" href="#">Privacy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-sans text-sm tracking-widest uppercase text-[#496455] mb-6 font-bold">Social</h4>
+<div class="flex space-x-6 text-[#496455]">
+<a class="hover:text-[#9c0000] transition-colors" href="#"><span class="material-symbols-outlined">camera</span></a>
+<a class="hover:text-[#9c0000] transition-colors" href="#"><span class="material-symbols-outlined">brush</span></a>
+<a class="hover:text-[#9c0000] transition-colors" href="#"><span class="material-symbols-outlined">spa</span></a>
+</div>
+</div>
+</div>
+</footer>
+
+<!-- Floating Floral Cart (Specialized Component) -->
+<div class="fixed bottom-8 right-8 z-40">
+<button class="botanical-glass p-6 rounded-full text-secondary shadow-lg hover:shadow-xl transition-all border border-outline-variant/10 group">
+<div class="relative">
+<span class="material-symbols-outlined text-3xl">local_florist</span>
+<span class="absolute -top-2 -right-2 bg-primary text-on-primary text-[10px] w-5 h-5 flex items-center justify-center rounded-full font-bold">0</span>
+</div>
+</button>
+</div>
+
+</body></html>
